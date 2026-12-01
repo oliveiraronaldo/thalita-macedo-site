@@ -1,0 +1,6 @@
+# Arquivos só de desenvolvimento: não vão para o site publicado
+tests/
+.venv/
+.pytest_cache/
+requirements-dev.txt
+pytest.ini

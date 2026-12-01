@@ -1,0 +1,5 @@
+# Dependências só para os testes (o site em si não precisa de nada)
+pytest==8.3.4
+pytest-playwright==0.6.2
+playwright==1.49.1
+beautifulsoup4==4.12.3
